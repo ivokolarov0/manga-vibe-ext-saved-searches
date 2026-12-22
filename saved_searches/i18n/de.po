@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Saved searches\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Adds the Saved and Save search buttons to the library page"
+msgstr "Fügt der Bibliotheksseite die Buttons Gespeichert und Suche speichern hinzu"
+
+msgid "At most {n} saved searches"
+msgstr "Höchstens {n} gespeicherte Suchen"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete the saved search “{name}”?"
+msgstr "Die gespeicherte Suche „{name}“ löschen?"
+
+msgid "Delete {name}"
+msgstr "{name} löschen"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Give the search a name"
+msgstr "Gib der Suche einen Namen"
+
+msgid "In the library: keep the filters and sort under a name, and pick them again from Saved"
+msgstr "In der Bibliothek: Filter und Sortierung unter einem Namen behalten und unter „Gespeichert“ wieder wählen"
+
+msgid "Keep the library page's filters and sort under a name (e.g. Isekai) and pick them again from the Saved button."
+msgstr "Speichert Filter und Sortierung der Bibliotheksseite unter einem Namen (z. B. Isekai) und holt sie über den Button Gespeichert zurück."
+
+msgid "Keep these filters under a name: the Saved button brings them back"
+msgstr "Diese Filter unter einem Namen speichern: der Button Gespeichert holt sie zurück"
+
+msgid "Keeps its searches in MangaVibe's database; connects to nothing"
+msgstr "Speichert seine Suchen in der Datenbank von MangaVibe; verbindet sich mit nichts"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "No saved searches yet"
+msgstr "Noch keine gespeicherten Suchen"
+
+msgid "Pick filters (for example the tag Isekai) and a sort, then save them here. A saved search works in every library."
+msgstr "Wähle Filter (zum Beispiel den Tag Isekai) und eine Sortierung und speichere sie hier. Eine gespeicherte Suche funktioniert in jeder Bibliothek."
+
+msgid "Pick some filters first"
+msgstr "Wähle zuerst Filter"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Save search"
+msgstr "Suche speichern"
+
+msgid "Save this search"
+msgstr "Diese Suche speichern"
+
+msgid "Saved"
+msgstr "Gespeichert"
+
+msgid "Saved as “{name}”. The Saved button brings it back, in any library."
+msgstr "Als „{name}“ gespeichert. Der Button Gespeichert holt sie in jeder Bibliothek zurück."
+
+msgid "Saved search not found"
+msgstr "Gespeicherte Suche nicht gefunden"
+
+msgid "Saved searches"
+msgstr "Gespeicherte Suchen"
+
+msgid "Show these series"
+msgstr "Diese Serien zeigen"
+
+msgid "Shown now: tap to clear it"
+msgstr "Wird gerade gezeigt: tippen zum Entfernen"
+
+msgid "Try again"
+msgstr "Erneut versuchen"

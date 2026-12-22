@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Saved searches\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Adds the Saved and Save search buttons to the library page"
+msgstr "ライブラリのページに保存ボタンと検索を保存ボタンを追加します"
+
+msgid "At most {n} saved searches"
+msgstr "保存できる検索は {n} 件までです"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete the saved search “{name}”?"
+msgstr "保存した検索「{name}」を削除しますか？"
+
+msgid "Delete {name}"
+msgstr "{name} を削除"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Give the search a name"
+msgstr "検索に名前を付けてください"
+
+msgid "In the library: keep the filters and sort under a name, and pick them again from Saved"
+msgstr "ライブラリで：絞り込みと並べ替えに名前を付けて保存し、「保存済み」からまた選べます"
+
+msgid "Keep the library page's filters and sort under a name (e.g. Isekai) and pick them again from the Saved button."
+msgstr "ライブラリの絞り込みと並べ替えに名前（例：異世界）を付けて保存し、保存ボタンから呼び出します。"
+
+msgid "Keep these filters under a name: the Saved button brings them back"
+msgstr "この絞り込みに名前を付けて保存します。保存ボタンで呼び出せます"
+
+msgid "Keeps its searches in MangaVibe's database; connects to nothing"
+msgstr "検索を MangaVibe のデータベースに保存します。外部には接続しません"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "No saved searches yet"
+msgstr "保存した検索はまだありません"
+
+msgid "Pick filters (for example the tag Isekai) and a sort, then save them here. A saved search works in every library."
+msgstr "絞り込み（例：タグ「異世界」）と並べ替えを選んでここに保存します。保存した検索はどのライブラリでも使えます。"
+
+msgid "Pick some filters first"
+msgstr "先に絞り込みを選んでください"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save search"
+msgstr "検索を保存"
+
+msgid "Save this search"
+msgstr "この検索を保存"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "Saved as “{name}”. The Saved button brings it back, in any library."
+msgstr "「{name}」として保存しました。どのライブラリでも保存ボタンから呼び出せます。"
+
+msgid "Saved search not found"
+msgstr "保存した検索が見つかりません"
+
+msgid "Saved searches"
+msgstr "保存した検索"
+
+msgid "Show these series"
+msgstr "これらのシリーズを表示"
+
+msgid "Shown now: tap to clear it"
+msgstr "表示中：タップで解除"
+
+msgid "Try again"
+msgstr "再試行"

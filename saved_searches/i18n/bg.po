@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Saved searches\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Adds the Saved and Save search buttons to the library page"
+msgstr "Добавя бутоните Запазени и Запази търсенето на страницата на библиотеката"
+
+msgid "At most {n} saved searches"
+msgstr "Най-много {n} запазени търсения"
+
+msgid "Delete"
+msgstr "Изтрий"
+
+msgid "Delete the saved search “{name}”?"
+msgstr "Да се изтрие ли запазеното търсене „{name}“?"
+
+msgid "Delete {name}"
+msgstr "Изтрий {name}"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Give the search a name"
+msgstr "Дайте име на търсенето"
+
+msgid "In the library: keep the filters and sort under a name, and pick them again from Saved"
+msgstr "В библиотеката: запазете филтрите и подредбата под име и ги изберете отново от „Запазено“"
+
+msgid "Keep the library page's filters and sort under a name (e.g. Isekai) and pick them again from the Saved button."
+msgstr "Запазва филтрите и подредбата на библиотеката под име (напр. Isekai) и ги избира отново от бутона Запазени."
+
+msgid "Keep these filters under a name: the Saved button brings them back"
+msgstr "Запази тези филтри под име: бутонът Запазени ги връща"
+
+msgid "Keeps its searches in MangaVibe's database; connects to nothing"
+msgstr "Пази търсенията си в базата данни на MangaVibe; не се свързва никъде"
+
+msgid "Loading…"
+msgstr "Зареждане…"
+
+msgid "Name"
+msgstr "Име"
+
+msgid "No saved searches yet"
+msgstr "Още няма запазени търсения"
+
+msgid "Pick filters (for example the tag Isekai) and a sort, then save them here. A saved search works in every library."
+msgstr "Изберете филтри (например етикета Isekai) и подредба, после ги запазете тук. Запазеното търсене работи във всяка библиотека."
+
+msgid "Pick some filters first"
+msgstr "Първо изберете филтри"
+
+msgid "Save"
+msgstr "Запази"
+
+msgid "Save search"
+msgstr "Запази търсенето"
+
+msgid "Save this search"
+msgstr "Запази това търсене"
+
+msgid "Saved"
+msgstr "Запазено"
+
+msgid "Saved as “{name}”. The Saved button brings it back, in any library."
+msgstr "Запазено като „{name}“. Бутонът Запазени го връща във всяка библиотека."
+
+msgid "Saved search not found"
+msgstr "Запазеното търсене не е намерено"
+
+msgid "Saved searches"
+msgstr "Запазени търсения"
+
+msgid "Show these series"
+msgstr "Покажи тези поредици"
+
+msgid "Shown now: tap to clear it"
+msgstr "Показва се сега: докоснете, за да го изчистите"
+
+msgid "Try again"
+msgstr "Опитай отново"
